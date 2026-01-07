@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>💳 Métodos de Pago - TravelGo</title>
+  <link rel="stylesheet" href="pago.css">
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="index.html">✈️ TravelGo</a></div>
+  
+  <!-- Botón hamburguesa -->
+  <div class="menu-toggle">
+    <img src="img/menu-hamburguesa.png" alt="Menú" id="menu-btn">
+  </div>
+
+  <nav>
+    <ul id="menu-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="reserva.html">Solicitar Viajes</a></li>
+      <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+      <li><a href="nosotros.html">Sobre Nosotros</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<main style="padding:2rem;">
+  <h2>💳 Selecciona tu método de pago</h2>
+
+  <!-- Mostrar transporte confirmado -->
+  <div id="transporteConfirmado" class="resumen-transporte"></div>
+
+  <!-- Opciones de pago -->
+  <div class="metodos-pago">
+    <button class="opcion-pago" data-metodo="tarjeta">Tarjeta de Crédito</button>
+    <button class="opcion-pago" data-metodo="pagoMovil">Pago Móvil</button>
+    <button class="opcion-pago" data-metodo="efectivo">Efectivo en Recepción</button>
+  </div>
+
+  <!-- Detalle dinámico -->
+  <div id="detallePago" class="detalle-pago"></div>
+
+  <!-- Subir comprobante -->
+  <div id="subirComprobante" class="oculto">
+    <h4>📤 Subir comprobante de pago</h4>
+    <input type="file" id="inputComprobante" accept="image/*">
+  </div>
+</main>
+
+<footer>
+  <div class="footer-contenido">
+    <!-- Logo y descripción -->
+    <div class="footer-logo">
+      <h3>✈️ TravelGo</h3>
+      <p>TraveGo – Agencia de Viajes Turísticos: Nos ubicamos en la Avenida Principal de Santa Teresa del Tuy, frente a la Plaza Bolívar de Santa Teresa, Estado Miranda, Venezuela.
+        <br>
+        <br>Tu compañero ideal para descubrir destinos, hoteles y transportes únicos.</p>
+    </div>
+
+
+    <!-- Enlaces rápidos -->
+    <div class="footer-links">
+      <h4>Enlaces Rápidos</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="reserva.html">Solicitar Viajes</a></li>
+        <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </div>
+
+    <!-- Redes sociales -->
+    <div class="footer-social">
+      <h4>Información de la Empresa</h4>
+      <ul>
+        <li><a href="#">YouTube.com/TravelGo</a></li>
+        <li><a href="#">Instagram.com/@TravelGo</a></li>
+        <li><a href="#">Facebook.com/TravelGo</a></li>
+        <li><a href="#">TikTok.com/@TravelGo</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Copyright separado -->
+  <div class="footer-copy">
+    <p>&copy; 2025 TravelGo. Todos los derechos reservados. TravelGo C.A. – RIF: J-12345678-9</p>
+  </div>
+</footer>
+
+<script src="pago.js"></script>
+</body>
+</html>

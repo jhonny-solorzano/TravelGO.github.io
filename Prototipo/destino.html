@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>✈️ Hoteles - TravelGo</title>
+  <link rel="stylesheet" href="destino.css">
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="index.html">✈️ TravelGo</a></div>
+
+  <div class="menu-toggle">
+    <img src="img/menu-hamburguesa.png" alt="Menú" id="menu-btn">
+  </div>
+
+  <nav>
+    <ul id="menu-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+      <li><a href="nosotros.html">Sobre Nosotros</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hoteles">
+  <h2>Hoteles Disponibles</h2>
+  <div class="grid-hoteles">
+
+    <div class="hotel-card">
+      <img src="img/Aguamiel & Club de Montaña.jpg" alt="Aguamiel & Club de Montaña">
+      <h3>Aguamiel & Club de Montaña</h3>
+      <p>Glamping de lujo en los páramos andinos, confort y gastronomía gourmet.</p>
+      <div class="estrellas">⭐⭐⭐⭐⭐</div>
+      <p class="precio" data-usd="140">Desde $140 / noche</p>
+      <button class="reservar" data-hotel="paris">Más Información</button>
+    </div>
+
+    <div class="hotel-card">
+      <img src="img/Hotel Ara Merú Lodge.jpg" alt="Ara Merú Lodge">
+      <h3>Ara Merú Lodge</h3>
+      <p>Hotel de lujo 5 estrellas en plena selva, vistas a Canaima y tepuyes.</p>
+      <div class="estrellas">⭐⭐⭐⭐⭐</div>
+      <p class="precio" data-usd="130">Desde $130 / noche</p>
+      <button class="reservar" data-hotel="madrid">Más Información</button>
+    </div>
+
+    <div class="hotel-card">
+      <img src="img/Wyndham Concorde.jpg" alt="Wyndham Concorde">
+      <h3>Wyndham Concorde</h3>
+      <p>Habitaciones frente al mar, restaurantes, spa y piscina; resort completo.</p>
+      <div class="estrellas">⭐⭐⭐⭐⭐</div>
+      <p class="precio" data-usd="120">Desde $120 / noche</p>
+      <button class="reservar" data-hotel="cancun">Más Información</button>
+    </div>
+
+    <div class="hotel-card">
+      <img src="img/Hotel-Posada-La-Ardileña.jpg" alt="Hotel/Posada La Ardileña">
+      <h3>Hotel/Posada La Ardileña</h3>
+      <p>Estilo colonial refinado, atención personalizada y entorno frente al mar.</p>
+      <div class="estrellas">⭐⭐⭐⭐⭐</div>
+      <p class="precio" data-usd="100">Desde $100 / noche</p>
+      <button class="reservar" data-hotel="roma">Más Información</button>
+    </div>
+
+    <div class="hotel-card">
+      <img src="img/Waka Wená Lodge.jpg" alt="Waka Wená Lodge">
+      <h3>Waka Wená Lodge</h3>
+      <p>Diseño exclusivo, contacto con la naturaleza y servicios de alta gama.</p>
+      <div class="estrellas">⭐⭐⭐⭐</div>
+      <p class="precio" data-usd="90">Desde $90 / noche</p>
+      <button class="reservar" data-hotel="nuevayork">Más Información</button>
+    </div>
+
+    <div class="hotel-card">
+      <img src="img/La Laguna by LD.jpg" alt="La Laguna by LD">
+      <h3>La Laguna by LD</h3>
+      <p>Lodge boutique de lujo con estilo contemporáneo y experiencias únicas.</p>
+      <div class="estrellas">⭐⭐⭐⭐</div>
+      <p class="precio" data-usd="80">Desde $80 / noche</p>
+      <button class="reservar" data-hotel="buenosaires">Más Información</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Modal -->
+<div id="modal" class="modal oculto">
+  <div class="modal-contenido">
+    <span id="cerrar">&times;</span>
+    <h2 id="modal-titulo"></h2>
+    <p id="modal-descripcion"></p>
+    <ul id="modal-servicios"></ul>
+    <button id="confirmarHotel" class="confirmar">Confirmar este hotel</button>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-contenido">
+    <div class="footer-logo">
+      <h3>✈️ TravelGo</h3>
+      <p>TravelGo – Agencia de Viajes Turísticos: Santa Teresa del Tuy, Estado Miranda, Venezuela.<br><br>Tu compañero ideal para descubrir destinos, hoteles y transportes únicos.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Enlaces Rápidos</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="reserva.html">Solicitar Viajes</a></li>
+        <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Información de la Empresa</h4>
+      <ul>
+        <li><a href="#">YouTube.com/TravelGo</a></li>
+        <li><a href="#">Instagram.com/@TravelGo</a></li>
+        <li><a href="#">Facebook.com/TravelGo</a></li>
+        <li><a href="#">TikTok.com/@TravelGo</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-copy">
+    <p>&copy; 2025 TravelGo. Todos los derechos reservados. TravelGo C.A. – RIF: J-12345678-9</p>
+  </div>
+</footer>
+<script src="destino.js"></script>
+</body>
+</html>

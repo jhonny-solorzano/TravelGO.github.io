@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Hoteles Disponibles</title>
+  <link rel="stylesheet" href="solicitar_reserva.css">
+  <style>
+    /* Tarjeta de reserva (puedes mover esto a solicitar_reserva.css) */
+    .reserva-card {
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      padding: 1.5rem;
+      max-width: 700px;
+      margin: 2rem auto;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      animation: fadeIn 0.8s ease-in-out;
+      text-align: left;
+    }
+    .reserva-card h3 { color: #0077b6; margin-bottom: 1rem; }
+    .reserva-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start;
+    }
+    .reserva-detalles p { margin: 0.4rem 0; color: #333; }
+    .reserva-hotel { text-align: center; }
+    .reserva-hotel img {
+      width: 100%; max-width: 300px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-top: 0.5rem;
+    }
+    .total { margin-top: 1rem; font-weight: bold; color: #023e8a; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="index.html">✈️ TravelGo</a></div>
+
+  <div class="menu-toggle">
+    <img src="img/menu-hamburguesa.png" alt="Menú" id="menu-btn">
+  </div>
+
+  <nav>
+    <ul id="menu-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+      <li><a href="nosotros.html">Sobre Nosotros</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div id="infoReserva" class="reserva-card">
+  <h3>📋 Resumen de tu reserva</h3>
+  <div class="reserva-grid">
+    <div class="reserva-detalles">
+      <p><strong>Nombre:</strong> Juan Rodríguez</p>
+      <p><strong>Documento:</strong> 12.345.678</p>
+      <p><strong>Teléfono:</strong> +58 412 1234 567</p>
+      <p><strong>Fecha de llegada:</strong> 2026-01-10</p>
+      <p><strong>Fecha de salida:</strong> 2026-01-15</p>
+      <p><strong>Noches:</strong> 5</p>
+      <p><strong>Huéspedes:</strong> 2</p>
+      <p class="total">Total estimado: $1300</p>
+    </div>
+    <div class="reserva-hotel">
+      <h4>🏨 Hotel seleccionado</h4>
+      <img src="img/Hotel Ara Merú Lodge.jpg" alt="Ara Merú Lodge">
+      <p><strong>Ara Merú Lodge</strong></p>
+      <p>Precio por noche: $130</p>
+    </div>
+  </div>
+</div>
+
+  <!-- Contenedor de métodos de pago -->
+  <div id="metodosPago" class="metodos-pago oculto">
+
+    <h3>💳 Selecciona un método de pago</h3> 
+    <button class="opcion-pago" data-metodo="tarjeta">Tarjeta de Crédito</button> 
+    <button class="opcion-pago" data-metodo="pagoMovil">Pago Móvil</button> 
+    <button class="opcion-pago" data-metodo="efectivo">Efectivo en Recepción</button>
+
+    <div id="detallePago" class="detalle-pago"></div>
+
+    <!-- Botón para subir comprobante -->
+     <div id="subirComprobante" class="oculto">
+      <h4>📤 Subir comprobante de pago</h4> 
+      <input type="file" id="inputComprobante" accept="image/*">
+     </div>
+     
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-contenido">
+    <!-- Logo y descripción -->
+    <div class="footer-logo">
+      <h3>✈️ TravelGo</h3>
+      <p>TraveGo – Agencia de Viajes Turísticos: Nos ubicamos en la Avenida Principal de Santa Teresa del Tuy, frente a la Plaza Bolívar de Santa Teresa, Estado Miranda, Venezuela.
+        <br>
+        <br>Tu compañero ideal para descubrir destinos, hoteles y transportes únicos.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Enlaces Rápidos</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="reserva.html">Solicitar Viajes</a></li>
+        <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Información de la Empresa</h4>
+      <ul>
+        <li><a href="#">YouTube.com/TravelGo</a></li>
+        <li><a href="#">Instagram.com/@TravelGo</a></li>
+        <li><a href="#">Facebook.com/TravelGo</a></li>
+        <li><a href="#">TikTok.com/@TravelGo</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-copy">
+    <p>&copy; 2025 TravelGo. Todos los derechos reservados. TravelGo C.A. – RIF: J-12345678-9</p>
+  </div>
+</footer>
+
+<script src="hoteles.js"></script>
+</body>
+</html>

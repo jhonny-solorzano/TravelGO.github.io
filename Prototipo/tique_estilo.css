@@ -1,0 +1,73 @@
+body {
+margin: 0;
+font-family: 'Segoe UI', Arial, sans-serif;
+background: #e0f7fa;      /* color de fondo suave */
+}
+
+
+/* Estilo para el tique */
+/* Contenedor del tique */
+#tique {
+  max-width: 500px;
+  width: 90%;
+  margin: 2rem auto;          /* centra horizontalmente */
+  background: linear-gradient(135deg, #ffffff, #f1f5f9);
+  border: 2px dashed #0077b6;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  text-align: center;         /* centra el texto dentro */
+  position: relative;
+}
+
+
+/* Efecto de perforación en los lados */
+#tique::before,
+#tique::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: #fff;
+  border: 2px solid #0077b6;
+  border-radius: 50%;
+}
+
+#tique::before {
+  top: 50%;
+  left: -12px;
+  transform: translateY(-50%);
+}
+
+#tique::after {
+  top: 50%;
+  right: -12px;
+  transform: translateY(-50%);
+}
+
+/* Título del tique */
+#tique h2 {
+  color: #0077b6;
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  border-bottom: 2px solid #0096c7;
+  padding-bottom: 0.5rem;
+}
+
+/* Texto dentro del tique */
+#tique p {
+  margin: 0.6rem 0;
+  font-size: 1rem;
+  color: #023e8a;
+}
+
+#tique strong {
+  color: #03045e;
+}
+
+/* Separador */
+#tique hr {
+  border: none;
+  border-top: 2px dashed #0096c7;
+  margin: 1rem 0;
+}

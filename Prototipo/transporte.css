@@ -1,0 +1,336 @@
+/* Reset básico */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f1f5f9;
+  color: #333;
+}
+
+/* Header llamativo */
+header {
+  background: linear-gradient(135deg, #00b4d8, #0077b6);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.logo a {
+    text-decoration: none;
+    color: #fff;
+}
+
+/* Navegación */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+}
+
+/* Hover llamativo */
+nav ul li a:hover {
+  background-color: rgba(255,255,255,0.2);
+  color: #ffdd00;
+}
+
+/* Botón hamburguesa oculto en escritorio */
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+}
+
+.menu-toggle img {
+  width: 35px;
+  height: 35px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    display: none; /* Oculto por defecto en móvil */
+    flex-direction: column;
+    gap: 1rem;
+    background: #0077b6;
+    width: 100%;
+    padding: 1rem;
+    border-radius: 8px;
+  }
+
+  nav ul.show {
+    display: flex; /* Se muestra cuando se activa */
+  }
+
+  .menu-toggle {
+    display: block; /* Mostrar hamburguesa en móvil */
+  }
+}
+
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.logo a {
+  text-decoration: none;
+  color: #fff;
+}
+
+/* Título principal */
+main h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #0077b6;
+  font-size: 1.8rem;
+}
+
+/* Grid de tarjetas */
+.tarjetas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+  padding: 0 2rem;
+}
+
+/* Tarjeta individual */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card .info {
+  padding: 1rem;
+  text-align: center;
+}
+
+.card h3 {
+  color: #023e8a;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.card .estrellas {
+  display: block;
+  margin: 0.5rem 0;
+  color: #ffb703;
+  font-size: 1.2rem;
+}
+
+.card .precio {
+  font-weight: bold;
+  color: #ff6b00;
+  font-size: 1.1rem;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal.oculto {
+  display: none;
+}
+
+.modal-contenido {
+  background: linear-gradient(135deg, #ffffff, #f1f9ff);
+  padding: 2rem;
+  border-radius: 16px;
+  max-width: 600px;
+  width: 90%;
+  text-align: left;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Botón cerrar */
+#cerrarModal {
+  position: absolute;
+  top: 10px; right: 20px;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #ff4d6d;
+  transition: transform 0.3s ease;
+}
+#cerrarModal:hover {
+  transform: rotate(90deg);
+  color: #d90429;
+}
+
+/* Título del modal */
+#modalTitulo {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: #0077b6;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Lista de características */
+#modalCaracteristicas {
+  margin-top: 1rem;
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+}
+
+#modalCaracteristicas li {
+  background: linear-gradient(135deg, #90e0ef, #00b4d8);
+  color: #fff;
+  padding: 0.6rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+#modalCaracteristicas li:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #0077b6, #023e8a);
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.btn-confirmar {
+  display: block;
+  margin: 1.5rem auto 0 auto;
+  padding: 0.8rem 1.5rem;
+  background: linear-gradient(135deg, #00b4d8, #0077b6);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.btn-confirmar:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #0077b6, #023e8a);
+}
+
+
+
+/*footer*/
+
+footer {
+  background: #023e8a;
+  color: #fff;
+  padding: 2rem 1.5rem;
+  margin-top: 2rem;
+}
+
+.footer-contenido {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footer-logo h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #ffdd00;
+}
+
+.footer-logo p {
+  max-width: 250px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  text-align: justify;
+}
+
+.footer-links h4,
+.footer-social h4 {
+  margin-bottom: 0.8rem;
+  color: #ffdd00;
+}
+
+.footer-links ul,
+.footer-social ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li,
+.footer-social ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links ul li a,
+.footer-social ul li a {
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover,
+.footer-social ul li a:hover {
+  color: #ffdd00;
+}
+
+.footer-copy {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  padding-top: 1rem;
+}

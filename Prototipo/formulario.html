@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro e Inicio de Sesión</title>
+  <link rel="stylesheet" href="formulario.css">
+</head>
+<body>
+
+  <!-- Formulario de Registro -->
+  <section class="formulario" id="registerForm">
+    <h1>Crear Cuenta</h1>
+    <form id="formRegistro">
+      <label>Nombres:</label>
+      <input type="text" id="nombres" required>
+
+      <label>Apellidos:</label>
+      <input type="text" id="apellidos" required>
+
+      <label>Correo electrónico o Teléfono:</label>
+      <input type="text" id="contacto" required>
+
+      <label>Contraseña:</label>
+  <div class="password-container">
+      <input type="password" id="password" minlength="6" maxlength="10" required>
+      <span class="toggle-password" onclick="togglePassword('password')">
+      👁️
+    </span>
+  </div>
+
+<label>Repetir Contraseña:</label>
+<div class="password-container">
+  <input type="password" id="password2" minlength="6" maxlength="10" required>
+  <span class="toggle-password" onclick="togglePassword('password2')">
+    👁️
+  </span>
+</div>
+
+
+      <label>
+        <input type="checkbox" id="condiciones" required>Acepto las Condiciones
+      </label>
+
+      <label>
+        <input type="checkbox" id="promos">Recibir Notificaciones
+      </label>
+
+      <button type="submit">Registrarme</button>
+      <p class="error" id="errorRegistro"></p>
+    </form>
+  </section>
+
+  <!-- Formulario de Login -->
+  <section class="formulario" id="loginForm">
+    <h1>Iniciar Sesión</h1>
+    <form id="formLogin">
+      <label>Correo electrónico o Teléfono:</label>
+      <input type="text" id="loginContacto" required>
+
+      <label>Contraseña:</label>
+      <input type="password" id="loginPassword" required>
+
+      <button type="submit">Entrar</button>
+      <p class="error" id="errorLogin"></p>
+    </form>
+  </section>
+
+  <script src="formulario.js"></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+/* Estilos generales */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Header llamativo */
+header {
+  background: linear-gradient(135deg, #00b4d8, #0077b6);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.logo a {
+    text-decoration: none;
+    color: #fff;
+}
+
+/* Navegación */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+}
+
+/* Hover llamativo */
+nav ul li a:hover {
+  background-color: rgba(255,255,255,0.2);
+  color: #ffdd00;
+}
+
+/* Botón hamburguesa oculto en escritorio */
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+}
+
+.menu-toggle img {
+  width: 35px;
+  height: 35px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    display: none; /* Oculto por defecto en móvil */
+    flex-direction: column;
+    gap: 1rem;
+    background: #0077b6;
+    width: 100%;
+    padding: 1rem;
+    border-radius: 8px;
+  }
+
+  nav ul.show {
+    display: flex; /* Se muestra cuando se activa */
+  }
+
+  .menu-toggle {
+    display: block; /* Mostrar hamburguesa en móvil */
+  }
+}
+
+
+/*seccion-1 de inicio*/
+
+.viajes {
+  padding: 2rem;
+  background-color: #f9fafb;
+}
+
+.viajes h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #0077b6;
+}
+
+/* Grid de tarjetas: siempre 3 columnas */
+.tarjetas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+/* Estilo general de tarjeta */
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.info {
+  padding: 1rem;
+}
+
+.info h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #023e8a;
+}
+
+.info p {
+  font-size: 0.95rem;
+  color: #555;
+  margin: 0.5rem 0 1rem;
+}
+
+.precio {
+  font-weight: bold;
+  color: #0096c7;
+  font-size: 1.1rem;
+}
+
+/* Responsive: en pantallas pequeñas se apilan */
+@media (max-width: 900px) {
+  .tarjetas-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .tarjetas-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*estilos al apartado de los hoteles destacadso*/
+
+/* Estrellas de hoteles */
+.estrellas {
+  display: block;
+  font-size: 1.2rem;
+  color: #ffb703; /* dorado */
+  margin-bottom: 0.5rem;
+}
+
+/*imagen de fondo*/
+
+#descripcion {
+  padding: 3rem 2rem;
+  color: white;
+  text-align: justify;
+  background-image: url('/img/findo\ seccion\ de\ descripcion-inicio.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* efecto elegante tipo parallax */
+}
+
+#descripcion h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  color: #ffdd00; /* título llamativo */
+}
+
+#descripcion p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  background: rgba(0,0,0,0.5); /* fondo semitransparente para mejorar legibilidad */
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+/*footer*/
+
+footer {
+  background: #023e8a;
+  color: #fff;
+  padding: 2rem 1.5rem;
+  margin-top: 2rem;
+}
+
+.footer-contenido {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footer-logo h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #ffdd00;
+}
+
+.footer-logo p {
+  max-width: 250px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  text-align: justify;
+}
+
+.footer-links h4,
+.footer-social h4 {
+  margin-bottom: 0.8rem;
+  color: #ffdd00;
+}
+
+.footer-links ul,
+.footer-social ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li,
+.footer-social ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links ul li a,
+.footer-social ul li a {
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover,
+.footer-social ul li a:hover {
+  color: #ffdd00;
+}
+
+.footer-copy {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  padding-top: 1rem;
+}
+
+

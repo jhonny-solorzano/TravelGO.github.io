@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>✈️ Solicitar Viajes</title>
+  <link rel="stylesheet" href="reservar.css">
+  
+<header>
+  <div class="logo"><a href="index.html">✈️ TravelGo</a></div>
+  
+  <!-- Botón hamburguesa -->
+  <div class="menu-toggle">
+    <img src="img/menu-hamburguesa.png" alt="Menú" id="menu-btn">
+  </div>
+
+  <nav>
+    <ul id="menu-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="reserva.html">Solicitar Viajes</a></li>
+      <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+      <li><a href="nosotros.html">Sobre Nosotros</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Sección Hero con buscador -->
+  <section class="buscador">
+    <div class="overlay">
+      <h1>Encuentra Tu Próximo Destino ✈️</h1>
+      <form class="form-busqueda">
+        <div class="campo">
+          <label for="origen">📍 Origen</label>
+          <input type="text" id="origen" placeholder="Ej: Caracas, Venezuela">
+        </div>
+
+        <div class="campo">
+          <label for="destino">🌍 Destino</label>
+          <input type="text" id="destino" placeholder="Ej: Margarita, Venezuela">
+        </div>
+
+        <div class="campo">
+          <label for="fechaIda">📅 Fecha de ida</label>
+          <input type="date" id="fechaIda">
+        </div>
+
+        <div class="campo">
+          <label for="fechaVuelta">📅 Fecha de vuelta</label>
+          <input type="date" id="fechaVuelta">
+        </div>
+
+        <div class="campo">
+          <label for="pasajeros">👥 Pasajeros</label>
+          <input type="number" id="pasajeros" min="1" value="1">
+        </div>
+      </form>
+    </div>
+  </section>
+
+
+  <!-- Formulario de reserva -->
+  <section class="metodo-viaje">
+    <h2>Elige tu Método de Viaje</h2>
+    <form class="form-metodo">
+      <div class="opcion">
+        <input type="radio" id="avion" name="metodo" value="Aéreo" required>
+        <label for="avion">✈️ Transporte Aéreo</label>
+      </div>
+      <div class="opcion">
+        <input type="radio" id="bus" name="metodo" value="Terrestre">
+        <label for="bus">🚌 Transporte Terrestre</label>
+      </div>
+      <div class="opcion">
+        <input type="radio" id="barco" name="metodo" value="Acuático">
+        <label for="barco">🌊 Transporte Acuático</label>
+      </div>
+
+      <button type="button" id="btnIniciar">Solicitar Viaje</button>
+    </form>
+  </section>
+
+  <!-- Sección Tique generado -->
+  <section id="tique" style="display:none; text-align:center; padding:2rem; background:#fff; border-radius:10px; margin:2rem;">
+    <h2>🎫 Tique de Reserva</h2>
+    <p id="tiqueNombre"></p>
+    <p id="tiqueMetodo"></p>
+    <p id="tiqueCodigo"></p>
+  </section>
+
+
+
+<footer>
+  <div class="footer-contenido">
+    <!-- Logo y descripción -->
+    <div class="footer-logo">
+      <h3>✈️ TravelGo</h3>
+      <p>TraveGo – Agencia de Viajes Turísticos: Nos ubicamos en la Avenida Principal de Santa Teresa del Tuy, frente a la Plaza Bolívar de Santa Teresa, Estado Miranda, Venezuela.
+        <br>
+        <br>Tu compañero ideal para descubrir destinos, hoteles y transportes únicos.</p>
+    </div>
+
+
+    <!-- Enlaces rápidos -->
+    <div class="footer-links">
+      <h4>Enlaces Rápidos</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="reserva.html">Solicitar Viajes</a></li>
+        <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </div>
+
+    <!-- Redes sociales -->
+    <div class="footer-social">
+      <h4>Información de la Empresa</h4>
+      <ul>
+        <li><a href="#">YouTube.com/TravelGo</a></li>
+        <li><a href="#">Instagram.com/@TravelGo</a></li>
+        <li><a href="#">Facebook.com/TravelGo</a></li>
+        <li><a href="#">TikTok.com/@TravelGo</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Copyright separado -->
+  <div class="footer-copy">
+    <p>&copy; 2025 TravelGo. Todos los derechos reservados. TravelGo C.A. – RIF: J-12345678-9</p>
+  </div>
+</footer>
+
+
+
+<script src="reservar.js"></script>
+</body>
+</html>

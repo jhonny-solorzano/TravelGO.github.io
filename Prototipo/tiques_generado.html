@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tique del Usuario</title>
+  <link rel="stylesheet" href="reservar.css">
+  <link rel="stylesheet" href="tique_estilo.css">
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="index.html">✈️ TravelGo</a></div>
+  
+  <!-- Botón hamburguesa -->
+  <div class="menu-toggle">
+    <img src="img/menu-hamburguesa.png" alt="Menú" id="menu-btn">
+  </div>
+
+  <nav>
+    <ul id="menu-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+      <li><a href="nosotros.html">Sobre Nosotros</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="tique">
+  <h2>Tique del Usuario</h2>
+  <p id="tiqueNombre"></p>
+  <p id="tiqueMetodo"></p>
+  <p id="tiqueTransporte"></p> <!-- asegúrate de tener este -->
+  <p id="tiqueCodigo"></p>
+<hr>
+  <p id="tiqueOrigen"></p>
+  <p id="tiqueDestino"></p>
+  <p id="tiqueFechaIda"></p>
+  <p id="tiqueFechaVuelta"></p>
+  <p id="tiquePasajeros"></p>
+</section>
+
+
+<footer>
+  <div class="footer-contenido">
+    <!-- Logo y descripción -->
+    <div class="footer-logo">
+      <h3>✈️ TravelGo</h3>
+      <p>TraveGo – Agencia de Viajes Turísticos: Nos ubicamos en la Avenida Principal de Santa Teresa del Tuy, frente a la Plaza Bolívar de Santa Teresa, Estado Miranda, Venezuela.
+        <br>
+        <br>Tu compañero ideal para descubrir destinos, hoteles y transportes únicos.</p>
+    </div>
+
+
+    <!-- Enlaces rápidos -->
+    <div class="footer-links">
+      <h4>Enlaces Rápidos</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="reserva.html">Solicitar Viajes</a></li>
+        <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </div>
+
+    <!-- Redes sociales -->
+    <div class="footer-social">
+      <h4>Información de la Empresa</h4>
+      <ul>
+        <li><a href="#">YouTube.com/TravelGo</a></li>
+        <li><a href="#">Instagram.com/@TravelGo</a></li>
+        <li><a href="#">Facebook.com/TravelGo</a></li>
+        <li><a href="#">TikTok.com/@TravelGo</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Copyright separado -->
+  <div class="footer-copy">
+    <p>&copy; 2025 TravelGo. Todos los derechos reservados. TravelGo C.A. – RIF: J-12345678-9</p>
+  </div>
+</footer>
+
+  
+  <script>
+    // Recuperar datos desde localStorage
+    const data = JSON.parse(localStorage.getItem("tiqueData"));
+
+    if (data) {
+      document.getElementById("tiqueNombre").innerHTML = `<strong>${data.nombres} ${data.apellidos}</strong>`;
+      document.getElementById("tiqueMetodo").innerHTML = `🚘 Método de Transporte: <strong>${data.metodo}</strong>`;
+      document.getElementById("tiqueTransporte").innerHTML = `🚍 Transporte elegido: <strong>${data.transporte}</strong>`;
+      document.getElementById("tiqueCodigo").innerHTML = `🔑 Código del Boleto: <strong>${data.codigo}</strong>`;
+      document.getElementById("tiqueOrigen").innerHTML = `📍 Origen: <strong>${data.origen}</strong>`;
+      document.getElementById("tiqueDestino").innerHTML = `🌍 Destino: <strong>${data.destino}</strong>`;
+      document.getElementById("tiqueFechaIda").innerHTML = `📅 Fecha de ida: <strong>${data.fechaIda}</strong>`;
+      document.getElementById("tiqueFechaVuelta").innerHTML = `📅 Fecha de vuelta: <strong>${data.fechaVuelta || "No aplica"}</strong>`;
+      document.getElementById("tiquePasajeros").innerHTML = `👥 Pasajeros: <strong>${data.pasajeros}</strong>`;
+
+    } else {
+      document.getElementById("tiqueNombre").textContent = "❌ No se encontró información del tique.";
+    }
+
+      //menu hamburguesa 
+
+    document.addEventListener("DOMContentLoaded", () => {
+    const menuBtn = document.getElementById("menu-btn");
+    const menuLinks = document.getElementById("menu-links");
+
+    menuBtn.addEventListener("click", () => {
+    menuLinks.classList.toggle("show");
+  });
+});
+  </script>
+
+</body>
+</html>
